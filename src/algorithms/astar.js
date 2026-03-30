@@ -15,7 +15,7 @@
 
 // Pixels per unit of edge weight — derived from graph geometry.
 // This makes h(n) admissible: for every edge, euclidDist/SCALE <= weight.
-const SCALE = 215;
+const SCALE = 232;
 
 class MinHeap {
   constructor() { this.heap = []; }

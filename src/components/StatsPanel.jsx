@@ -25,7 +25,7 @@ export default function StatsPanel({ astar, bfs }) {
               <Metric label="Nodes explored" value={astar.visited} big />
               <Metric label="Path length" value={astar.found ? `${astar.pathLen} hops` : '—'} />
               <Metric label="Path cost" value={astar.found ? astar.cost.toFixed(2) : '—'} />
-              <Metric label="Compute time" value={`${astar.time}ms`} />
+              {/* <Metric label="Compute time" value={`${astar.time}ms`} /> */}
             </div>
             {both && (
               <div className="sc-bar-wrap">
@@ -49,7 +49,7 @@ export default function StatsPanel({ astar, bfs }) {
               <Metric label="Nodes explored" value={bfs.visited} big />
               <Metric label="Path length" value={bfs.found ? `${bfs.pathLen} hops` : '—'} />
               <Metric label="Path cost" value={bfs.found ? bfs.cost.toFixed(2) : '—'} />
-              <Metric label="Compute time" value={`${bfs.time}ms`} />
+              {/* <Metric label="Compute time" value={`${bfs.time}ms`} /> */}
             </div>
             {both && (
               <div className="sc-bar-wrap">
